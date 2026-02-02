@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background: linear-gradient(135deg, #0078D4, #00B4FF);
+    color: white;
+    padding: 60px 20px;
+}
+
+header button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: white;
+    color: #0078D4;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+.projects {
+    background: white;
+}
+
+.card {
+    background: #e8f1ff;
+    margin: 15px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background: #222;
+    color: white;
+    padding: 20px;
+}
